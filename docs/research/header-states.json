@@ -1,0 +1,32 @@
+{
+  "h0": {
+    "position": "absolute",
+    "top": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "mixBlend": "normal",
+    "height": "50px",
+    "zIndex": "auto",
+    "transform": "none"
+  },
+  "h1": {
+    "position": "absolute",
+    "top": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "mixBlend": "normal",
+    "height": "50px",
+    "zIndex": "auto",
+    "transform": "none"
+  },
+  "h2": {
+    "position": "absolute",
+    "top": "0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "mixBlend": "normal",
+    "height": "50px",
+    "zIndex": "auto",
+    "transform": "none"
+  }
+}

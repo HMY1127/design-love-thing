@@ -1,0 +1,139 @@
+{
+  "title": "首页 - Creght",
+  "lang": "",
+  "fonts": [
+    "\"Times New Roman\"",
+    "Inter, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "Montserrat"
+  ],
+  "topColors": [
+    [
+      "rgb(0, 0, 0)",
+      714
+    ],
+    [
+      "rgb(255, 255, 255)",
+      77
+    ],
+    [
+      "rgb(28, 31, 35)",
+      23
+    ],
+    [
+      "rgb(249, 248, 248)",
+      12
+    ],
+    [
+      "rgb(255, 255, 251)",
+      4
+    ],
+    [
+      "rgb(251, 251, 251)",
+      2
+    ],
+    [
+      "rgb(153, 153, 153)",
+      2
+    ]
+  ],
+  "topBgColors": [
+    [
+      "rgb(255, 255, 255)",
+      21
+    ],
+    [
+      "rgba(255, 255, 255, 0.5)",
+      20
+    ],
+    [
+      "rgb(11, 10, 10)",
+      8
+    ],
+    [
+      "rgb(0, 0, 0)",
+      7
+    ],
+    [
+      "rgb(38, 38, 38)",
+      3
+    ],
+    [
+      "rgba(0, 0, 0, 0.85)",
+      1
+    ],
+    [
+      "rgba(0, 0, 0, 0.33)",
+      1
+    ],
+    [
+      "rgba(65, 65, 65, 0.33)",
+      1
+    ]
+  ],
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://fsb.huglight.cn/project/mTvjvpabzGW/maifdMEZVHu__icon_1.png?w=768&fmt=webp",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://fsb.huglight.cn/project/mTvjvpabzGW/maifdMEZVHu__icon_1.png?w=768&fmt=webp",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "ogMeta": [
+    {
+      "key": "og:type",
+      "content": "article"
+    },
+    {
+      "key": "og:title",
+      "content": "首页 - Creght"
+    },
+    {
+      "key": "og:site_name",
+      "content": "Creght"
+    },
+    {
+      "key": "og:url",
+      "content": "https://pzpgctk7p1ea.site.creght.cn/"
+    },
+    {
+      "key": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "key": "twitter:site",
+      "content": "Creght"
+    },
+    {
+      "key": "twitter:title",
+      "content": "首页 - Creght"
+    },
+    {
+      "key": "twitter:description",
+      "content": ""
+    },
+    {
+      "key": "twitter:image",
+      "content": ""
+    }
+  ],
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400..700&display=swap",
+    "body{--weave-color-aomhv1lrmqi:#3370ff;--weave-color-8c1zopj0gc7:#7fc1ff;--weave-color-6ptqw5dg38:#004fb3;--weave-color-l3ceqvjl27q:#1c1f23;--weave-color-d9hrqfe6p2t:rgba(28, 31, 35, 0.8);--weave-colo",
+    "\n    @media (max-width: 600px) {\n        .mQiiStnukvD img {\n        \n        }\n    }\n\n    @media (max-width: 1023px) {\n        [data-name=\"hero-content\"] [data-name=\"desc\"]{\n            order:4;\n     "
+  ],
+  "bodyFont": "\"Times New Roman\"",
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "bodyColor": "rgb(0, 0, 0)",
+  "htmlScrollBehavior": "auto",
+  "bodyScrollBehavior": "auto",
+  "scrollHeight": 16318,
+  "hasLenis": true,
+  "htmlClasses": "lenis",
+  "bodyClasses": ""
+}

@@ -1,0 +1,104 @@
+{
+  "rootChildren": 7,
+  "slides": [],
+  "imgs": [
+    {
+      "src": "lZfXFshKWJr__natural_beauty_cosmetics_arrangement.jpeg",
+      "w": 226,
+      "h": 283,
+      "rectTop": 11244,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfUqlChlUN__black_and_white_photo_of_professionals_working_indoors.jpeg",
+      "w": 719,
+      "h": 359,
+      "rectTop": 11244,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfWSBSUtKX__minimalist_white_spheres_on_blue.jpeg",
+      "w": 283,
+      "h": 213,
+      "rectTop": 11244,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfXnMCdWVQ__image.png",
+      "w": 226,
+      "h": 283,
+      "rectTop": 11694,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfXfAuuHWZ__futuristic_science_fiction_corridor.jpeg",
+      "w": 599,
+      "h": 290,
+      "rectTop": 11694,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfYIHVuApt__minimalist_spiral_staircase.jpeg",
+      "w": 200,
+      "h": 283,
+      "rectTop": 11694,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfXSaLAMFi__winter_street_scene.jpeg",
+      "w": 234,
+      "h": 283,
+      "rectTop": 12634,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfYlfqGbOF__pexels_skylake_27574694.jpg",
+      "w": 719,
+      "h": 479,
+      "rectTop": 12634,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfXUVzkdnJ__cosmetic_product_arrangement.jpeg",
+      "w": 226,
+      "h": 283,
+      "rectTop": 12634,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfXfAuuHWZ__futuristic_science_fiction_corridor.jpeg",
+      "w": 599,
+      "h": 290,
+      "rectTop": 10794,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfZcvBvWTp__serenity_in_soft_knit.jpeg",
+      "w": 1439,
+      "h": 1084,
+      "rectTop": 10794,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfUqlChlUN__black_and_white_photo_of_professionals_working_indoors.jpeg",
+      "w": 1439,
+      "h": 719,
+      "rectTop": 10794,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfYlfqGbOF__pexels_skylake_27574694.jpg",
+      "w": 1439,
+      "h": 959,
+      "rectTop": 10794,
+      "parent": "frame-img-box"
+    },
+    {
+      "src": "lZfYRmMlgba__modern_desert_architecture.jpeg",
+      "w": 1439,
+      "h": 823,
+      "rectTop": 11694,
+      "parent": "frame-img-box"
+    }
+  ]
+}
