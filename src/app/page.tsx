@@ -9,10 +9,12 @@ import ServicesSection from '@/components/ServicesSection';
 import CtaSection from '@/components/CtaSection';
 import HowWeDoSection from '@/components/HowWeDoSection';
 import SiteFooter from '@/components/SiteFooter';
+import CustomCursor from '@/components/CustomCursor';
 
 export default function Home() {
   return (
     <LenisProvider>
+      <CustomCursor />
       <SiteHeader />
       <main>
         <HeroSection />
